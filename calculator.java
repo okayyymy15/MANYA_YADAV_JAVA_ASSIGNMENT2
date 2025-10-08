@@ -50,24 +50,24 @@ public class calculator{
                 int n = input.nextInt();
                 System.out.print("Enter second number: ");
                 int n1 = input.nextInt();
-                System.out.println("Result: " + calc.substract(n, n1));
+                System.out.println("SUBTRACT IS: " + calc.substract(n, n1));
             }
             else if (choice == 3) {
                 System.out.print("Enter first number: ");
                 double n = input.nextDouble();
                 System.out.print("Enter second number: ");
                 double n1 = input.nextDouble();
-                System.out.println("Result: " + calc.multiply(n, n1));
+                System.out.println("PRODUCT IS: " + calc.multiply(n, n1));
 
             } else if (choice == 4) {
                 System.out.print("Enter first number: ");
                 int n = input.nextInt();
                 System.out.print("Enter second number: ");
                 int n1 = input.nextInt();
-                System.out.println("Result: " + calc.divide(n, n1));
+                System.out.println("DIVISION IS: " + calc.divide(n, n1));
 
             } else if (choice == 5) {
-                System.out.println("Exiting-->Thank you!");
+                System.out.println("Exiting");
 
             } else {
                 System.out.println("Invalid choice! Please try again.");
@@ -80,3 +80,4 @@ public class calculator{
 
 
 }
+
